@@ -50,3 +50,5 @@ npm run dev
 ```
 
 Your application will be available at `http://localhost:3000`.
+
+Hi! Let's see what value CodeRabbit could bring to this...
